@@ -1,0 +1,70 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags: []
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - Ground
+  - Water
+  - UI
+  - Breakable
+  - Pushable
+  - Enemy
+  - Interactable
+  - Hint
+  - EchoInteractable
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Background
+    uniqueID: 1475083347
+    locked: 0
+  - name: FarDecoration
+    uniqueID: 2086292967
+    locked: 0
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Terrain
+    uniqueID: 2225411585
+    locked: 0
+  - name: Objects
+    uniqueID: 3467143539
+    locked: 0
+  - name: Characters
+    uniqueID: 1964477473
+    locked: 0
+  - name: Foreground
+    uniqueID: 27688911
+    locked: 0
+  - name: Effects
+    uniqueID: 4061750345
+    locked: 0
+  - name: WorldUI
+    uniqueID: 3468415097
+    locked: 0
+  m_RenderingLayers:
+  - Default
+  m_MigratedRenderPipelines: []

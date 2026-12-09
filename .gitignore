@@ -1,0 +1,42 @@
+# Unity generated folders
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Visual Studio
+.vs/
+.idea/
+.vscode/
+*.csproj
+*.sln
+*.slnx
+*.user
+*.userprefs
+*.suo
+
+# Temporary files
+*.tmp
+*.log
+*.pdb
+*.mdb
+*.pidb
+
+# Windows and macOS
+Thumbs.db
+.DS_Store
+
+# Unity Version Control
+.plastic/
+
+# Local folders
+/Report/
+/bu/
+
+# Crash reports
+sysinfo.txt
